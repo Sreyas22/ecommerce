@@ -1,0 +1,52 @@
+/* ProtectedRoute.css */
+
+/* Loading state styling */
+.protected-route-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 1.2rem;
+    color: #2c3e50;
+  }
+  
+  .protected-route-loading::after {
+    content: '...';
+    display: inline-block;
+    animation: ellipsis 1.5s infinite;
+  }
+  
+  @keyframes ellipsis {
+    0% { content: '.'; }
+    33% { content: '..'; }
+    66% { content: '...'; }
+  }
+  
+  /* Error/redirect states (invisible since Navigate handles redirects) */
+  .protected-route-error {
+    /* These styles are intentionally minimal since redirects happen immediately */
+    display: none;
+  }
+  
+  /* Admin-specific styling (if you want to add visual feedback) */
+  .admin-access-denied {
+    text-align: center;
+    padding: 2rem;
+    color: #dc3545;
+    background-color: #f8d7da;
+    border-radius: 8px;
+    margin: 2rem auto;
+    max-width: 600px;
+  }
+  
+  /* Responsive considerations */
+  @media (max-width: 768px) {
+    .protected-route-loading {
+      font-size: 1rem;
+    }
+    
+    .admin-access-denied {
+      margin: 1rem;
+      padding: 1rem;
+    }
+  }

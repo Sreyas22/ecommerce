@@ -1,0 +1,70 @@
+/* CartPage.css */
+
+/* Main container styles */
+.cart-page {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    animation: fadeIn 0.3s ease-out;
+  }
+  
+  /* Loading state */
+  .cart-loading {
+    text-align: center;
+    padding: 3rem;
+    font-size: 1.2rem;
+    color: #4a5568;
+  }
+  
+  /* Page title (uncomment if using) */
+  /*
+  .cart-page h1 {
+    font-size: 2rem;
+    color: #2d3748;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+  */
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 1024px) {
+    .cart-page {
+      max-width: 900px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .cart-page {
+      padding: 0 1rem;
+    }
+    
+    /* Uncomment if using title */
+    
+    .cart-page h1 {
+      font-size: 1.8rem;
+      margin-bottom: 1.5rem;
+    }
+    
+  }
+  
+  @media (max-width: 480px) {
+    .cart-page {
+      padding: 0 0.75rem;
+    }
+    
+    .cart-loading {
+      padding: 2rem;
+    }
+  }
